@@ -1,0 +1,26 @@
+# UART Transmitter using Verilog
+
+This project implements a UART (Universal Asynchronous Receiver Transmitter) transmitter using Verilog HDL.
+
+The UART transmitter converts 8-bit parallel data into serial data and transmits it one bit at a time.
+
+**Features**
+
+- 8-bit parallel data input
+- Serial data transmission
+- Start bit generation
+- LSB-first data transmission
+- Stop bit generation
+- Busy signal to indicate transmission status
+
+**Tools Used**
+
+- Verilog HDL
+- EDA Playground
+- Icarus Verilog
+- EPWave
+
+**Simulation**
+
+The design is verified using a Verilog testbench. The transmitted serial data is observed and checked through simulation output and waveforms.
+
