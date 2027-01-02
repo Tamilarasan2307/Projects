@@ -9,6 +9,8 @@ module tb;
   always #5 clk = ~clk;
   
   initial begin
+    $dumpfile("spi_mode0.vcd");
+    $dumpvars(0,tb);
     $monitor("Time = %0d SCK = %b Reset = %b Start = %b BUSY = %b MISO = %b MOSI = %b D_Out_Slave = %b Finish = %b",$time,sck,reset,start,busy,miso,mosi,d_out_slave,finish);
     clk = 1'b0;
     miso = 1'b0;
